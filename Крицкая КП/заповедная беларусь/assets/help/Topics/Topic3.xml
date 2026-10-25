@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T19:56:25.541Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Движение</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">Движение</para>
+    </header>
+    <para styleclass="Normal"><text style="font-size:14pt;">- A или ← (стрелка влево) — персонаж идёт влево.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- D или → (стрелка вправо) — персонаж идёт вправо.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- Персонаж автоматически поворачивается в сторону движения,</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;"> а его спрайт зеркально отражается.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- Скорость движения фиксирована, </text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">персонаж не может разгоняться или тормозить.</text></para>
+  </body>
+</topic>

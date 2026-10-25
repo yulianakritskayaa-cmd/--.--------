@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T19:57:28.535Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Главная</title>
+  <body>
+    <header>
+      <para styleclass="Heading1" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;;">Главная</text></para>
+    </header>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">Это образовательная игра-платформер, посвящённая особо охраняемым природным </text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">территориям Беларуси. Вам предстоит исследовать шесть заповедников, </text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">собирать монеты, отвечать на вопросы о природе и узнавать интересные факты. </text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">Игра создана для того, чтобы в увлекательной форме познакомиться</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> с богатством и разнообразием белорусской природы.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">В этом справочнике вы найдёте полное описание игры:</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> от управления до деталей прохождения каждого уровня.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> Используйте оглавление слева для навигации.</text></para>
+  </body>
+</topic>

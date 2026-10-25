@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T01:05:56.485Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>О программе</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">О программе</para>
+    </header>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">«Заповедная Беларусь»</text><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> — интерактивная игра, разработанная </text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">как учебный проект. Игра объединяет жанр платформера с элементами</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> викторины, что позволяет не только получать удовольствие от прохождения,</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> но и расширять знания о заповедниках и национальных парках Беларуси.</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">Основные особенности:</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">- 6 уровней, соответствующих разным заповедникам (Беловежская пуща,</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> Браславские озёра, Нарочанский парк, Припятский парк, Березинский </text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">заповедник, Полесский заповедник).</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">- Уникальные фоны, платформы и вопросы для каждого уровня.</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">- Динамичная система очков: начисление за сбор монет, прохождение</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;"> платформ и правильные ответы; штрафы за падения и ошибки.</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">- Кастомный курсор, меню настроек и паузы, справочная система.</text></para>
+    <para styleclass="Normal"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt;">- Игра создана на библиотеке SFML 3.1.0, работает в полноэкранном режиме.</text></para>
+  </body>
+</topic>

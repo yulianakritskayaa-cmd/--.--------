@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T01:06:57.693Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Цель игры</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">Цель игры</para>
+    </header>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">Главная задача игрока — пройти уровень, собрав все монеты,</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> посетив все платформы (кроме финишной) и ответив на все вопросы-ловушки.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> После выполнения этих условий откроется финишная платформа,</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> касание которой приводит к победе.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">Более конкретно:</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">- На каждом уровне 12 платформ. Нужно наступить </text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">на каждую из них (кроме последней, финишной), </text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">чтобы счётчик прогресса достиг 11/11.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">- Монеты разбросаны по уровню — их сбор необязателен,</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> но даёт дополнительные очки.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;">- Викторина активируется на платформах-ловушках.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> Ответить на все вопросы правильно необходимо</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> для завершения уровня (неправильный ответ возвращает</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-family:&apos;Times New Roman&apos;; font-size:14pt; font-weight:bold;"> игрока на старт, но платформа остаётся не пройденной).</text></para>
+  </body>
+</topic>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T19:56:16.850Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Настройки</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">Настройки</para>
+    </header>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt; font-weight:bold;">Меню настроек доступно с карты заповедников (главного меню) по нажатию клавиши ESC.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;">- В меню настроек представлены три пункта:</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;">- Звук — включает или выключает фоновую музыку.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;"> При нажатии меняется иконка кнопки (с zv.vkl.png на zv.vikl.png и обратно).</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;"> Громкость регулируется программно (при включении — 30–40%, при выключении — 0%).</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;">- Об игре — открывает отдельное информационное окно с описанием проекта,</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;"> автором и используемыми технологиями. Окно оформлено в виде</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;"> бумажного листа на тёмном фоне.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;">- Выход из игры — немедленно закрывает приложение.</text></para>
+    <para styleclass="Normal" style="text-align:justify;"><text style="font-size:14pt;"> Выход без дополнительных подтверждений (для удобства).</text></para>
+  </body>
+</topic>

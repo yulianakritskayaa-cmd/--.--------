@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-06-18T19:56:30.945Z" lasteditedby="yulww" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Прыжки</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">Прыжки</para>
+    </header>
+    <para styleclass="Normal"><text style="font-size:14pt;">- W или ↑ (стрелка вверх) — прыжок.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;"> Если персонаж стоит на платформе, он подпрыгивает вверх.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- Двойной прыжок — если нажать клавишу прыжка ещё раз в воздухе,</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;"> персонаж совершит второй прыжок. Это позволяет преодолевать </text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">большие расстояния между платформами.</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- Количество доступных прыжков сбрасывается до двух каждый раз,</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;"> когда персонаж касается любой платформы (становится на неё).</text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">- Высота и длина прыжка фиксированы и зависят от гравитации </text></para>
+    <para styleclass="Normal"><text style="font-size:14pt;">и начальной скорости.</text></para>
+  </body>
+</topic>
